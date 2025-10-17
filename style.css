@@ -1,7 +1,7 @@
 @font-face {
-  font-family: "San Francisco";
+  font-family: 'San Francisco';
   font-weight: 400;
-  src: url("https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-regular-webfont.woff");
+  src: url('https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-regular-webfont.woff');
 }
 
 * {
@@ -18,7 +18,7 @@ html {
 
 body {
   height: 100dvh;
-  font-family: "San Francisco";
+  font-family: 'San Francisco';
 }
 
 ul {
@@ -137,7 +137,7 @@ main {
         }
       }
 
-      & input[type="radio"]:checked + label {
+      & input[type='radio']:checked + label {
         border-radius: 50%;
         border: 0.125rem solid #0066cc;
       }
@@ -184,7 +184,7 @@ main {
       cursor: pointer;
     }
 
-    & input[type="radio"]:checked + label {
+    & input[type='radio']:checked + label {
       border: 0.125rem solid #0066cc;
     }
   }
@@ -307,7 +307,7 @@ main {
       }
     }
 
-    & input[type="radio"]:checked + label > img {
+    & input[type='radio']:checked + label > img {
       border-color: #d2d2d6;
     }
   }
